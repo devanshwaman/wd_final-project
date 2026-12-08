@@ -1,0 +1,2 @@
+(function(){var g=document.getElementById('reviewGrid');if(!g||!window.REVIEWS)return;
+g.innerHTML=REVIEWS.map(function(r){return '<div class="rev reveal in"><div class="stars" aria-hidden="true">\u2605\u2605\u2605\u2605\u2605</div><p>'+r.text+'</p><span class="who">'+r.name+'</span><span class="tag">'+r.tag+'</span><span class="scores">Food '+r.food+'/5 &middot; Service '+r.service+'/5 &middot; Atmosphere '+r.atmos+'/5</span></div>'}).join('');})();
